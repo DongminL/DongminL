@@ -51,6 +51,9 @@
 #### 보행자 신호등 안내 서비스
 ##### 🔗 https://github.com/prgrms-web-devcourse-final-project/WEB2_3_SIGNAL-BUDDY_BE
 
+#### 키즈 카페 안내 방송 자동 재생 앱
+##### 🔗 https://github.com/DongminL/gogo-dino-kids-cafe-annc
+
 #### AI(OCSR)를 이용한 분자정보 검색 앱
 ##### 🔗 https://github.com/DongminL/Molecular_Search
 
@@ -59,9 +62,6 @@
 
 #### 영화 평점 사이트
 ##### 🔗 https://github.com/swWebProject/tag-project-2022
-
-#### 커피 쇼핑몰
-##### 🔗 https://github.com/prgrms-be-devcourse/NBE2-3-1-team7
 
 <br/>
 
