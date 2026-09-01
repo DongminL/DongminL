@@ -44,26 +44,7 @@
 <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=Slack&logoColor=white"/>
 <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/>
 
-------------------------------------------------------
-
-### 💻 Projects 💻
-
-#### 보행자 신호등 안내 서비스
-##### 🔗 https://github.com/prgrms-web-devcourse-final-project/WEB2_3_SIGNAL-BUDDY_BE
-
-#### 키즈 카페 안내 방송 자동 재생 앱
-##### 🔗 https://github.com/DongminL/gogo-dino-kids-cafe-annc
-
-#### AI(OCSR)를 이용한 분자정보 검색 앱
-##### 🔗 https://github.com/DongminL/Molecular_Search
-
-#### 웹 크롤링을 이용한 영화관 예매 오픈 알리미
-##### 🔗 https://github.com/DongminL/movie_reservation_notification
-
-#### 영화 평점 사이트
-##### 🔗 https://github.com/swWebProject/tag-project-2022
-
 <br/>
 
-[![Dongmin Lee's GitHub stats](https://github-readme-stats.vercel.app/api?username=DongminL&theme=onedark&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DongminL&layout=compact&theme=onedark)
+[![Dongmin Lee's GitHub stats](https://github-readme-stats-extended.vercel.app/api?username=DongminL&theme=onedark&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+![Top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=DongminL&layout=compact&theme=onedark)
