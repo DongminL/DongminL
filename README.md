@@ -45,6 +45,7 @@
 <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/>
 
 <br/>
+<br/>
 
 [![Dongmin Lee's GitHub stats](https://github-readme-stats-extended.vercel.app/api?username=DongminL&theme=onedark&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
 ![Top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=DongminL&layout=compact&theme=onedark)
