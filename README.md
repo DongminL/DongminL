@@ -5,7 +5,7 @@
 #### 백엔드 개발자 이동민입니다.
 
 [![Notion Badge](https://img.shields.io/badge/Notion-Resume-white?style=flat-square&logo=Notion)](https://dong-min.notion.site/df800a34837144d9a13d42133a06cd98)
-[![Notion Badge](https://img.shields.io/badge/Notion-Portfolio-white?style=flat-square&logo=Notion)](https://dong-min.notion.site/Portfolio-abd8a7749e8d44b1bd2e4138f883858a)
+[![Notion Badge](https://img.shields.io/badge/Notion-Portfolio-white?style=flat-square&logo=Notion)](https://app.notion.com/p/dong-min/34d92bd3b0b8806a9861edb602b30199?source=copy_link)
 [![Velog Badge](https://img.shields.io/badge/Velog-My%20Blog-Brightgreen?style=flat-square&logo=Velog)](https://velog.io/@milkskfk5677)
 
 ---
