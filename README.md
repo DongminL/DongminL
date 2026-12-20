@@ -2,7 +2,7 @@
 
 ### 🙋🏻‍♂ About Me
 #### 안녕하세요! 
-#### 백엔드 개발자 이동민입니다.
+#### 소프트웨어 엔지니어 이동민입니다.
 
 [![Notion Badge](https://img.shields.io/badge/Notion-Resume-white?style=flat-square&logo=Notion)](https://dong-min.notion.site/df800a34837144d9a13d42133a06cd98)
 [![Notion Badge](https://img.shields.io/badge/Notion-Portfolio-white?style=flat-square&logo=Notion)](https://app.notion.com/p/dong-min/34d92bd3b0b8806a9861edb602b30199?source=copy_link)
@@ -37,15 +37,10 @@
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>
 <img src="https://img.shields.io/badge/SASS-CC6699?style=flat-square&logo=SASS&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=Next.js&logoColor=white"/>
 
 #### Tools
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white"/>
 <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=Slack&logoColor=white"/>
 <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/>
 <img src="https://img.shields.io/badge/Claude Code-D97757?style=flat-square&logo=ClaudeCode&logoColor=white"/>
-
-<br/>
-<br/>
-
-[![Dongmin Lee's GitHub stats](https://github-readme-stats-extended.vercel.app/api?username=DongminL&theme=onedark&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-![Top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=DongminL&layout=compact&theme=onedark)
